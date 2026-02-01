@@ -1,0 +1,33 @@
+{
+    "error_codes": {
+        "BANK_TIMEOUT": "Likely issuer infrastructure degradation.",
+        "CONNECTION_REFUSED": "Potential firewall or rate-limiting issue.",
+        "INSUFFICIENT_FUNDS": "User error, do not retry aggressively."
+    },
+    "bank_heuristics": {
+        "HDFC": {
+            "peak_hours": [
+                9,
+                10,
+                11
+            ],
+            "known_issues": [
+                "UPI_LATENCY"
+            ]
+        },
+        "SBI": {
+            "peak_hours": [
+                18,
+                19,
+                20
+            ],
+            "known_issues": [
+                "AUTH_TIMEOUT"
+            ]
+        }
+    },
+    "general_facts": [
+        "Learned Pattern: Critical Failure (BANK_TIMEOUT) requires REROUTE_TRAFFIC frequently due to chronic instability.",
+        "Learned Pattern: Critical Failure (BANK_TIMEOUT) requires CIRCUIT_BREAKER frequently due to chronic instability."
+    ]
+}

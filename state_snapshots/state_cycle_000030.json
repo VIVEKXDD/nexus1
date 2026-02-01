@@ -1,0 +1,3178 @@
+{
+  "timestamp": "2026-02-01T09:06:07.538864",
+  "cycle": 30,
+  "state": {
+    "current_transactions": [
+      {
+        "txn_id": "71093dd2-593b-41bc-a0f4-6a3d363c38a2",
+        "merchant_id": "m_074",
+        "amount": 5000,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_db3defda18",
+        "bin": "424242",
+        "is_international": false,
+        "terminal_id": "APP_SDK",
+        "payment_method": "UPI",
+        "issuer_bank": "ICICI",
+        "network": "MASTERCARD",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 428,
+        "timestamp": 1769916965.158822
+      },
+      {
+        "txn_id": "6f8479d4-8453-4956-845d-4d296dd4adc2",
+        "merchant_id": "m_086",
+        "amount": 1299,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_bdd2d3af3a",
+        "bin": "424242",
+        "is_international": false,
+        "terminal_id": "APP_SDK",
+        "payment_method": "UPI",
+        "issuer_bank": "AXIS",
+        "network": "MASTERCARD",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 765,
+        "timestamp": 1769916965.158822
+      },
+      {
+        "txn_id": "308de7bf-1c74-40ac-bd39-fedd89e754a9",
+        "merchant_id": "m_051",
+        "amount": 99,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_9197e4844a",
+        "bin": "424242",
+        "is_international": false,
+        "terminal_id": "WEB_BROWSER",
+        "payment_method": "CARD",
+        "issuer_bank": "ICICI",
+        "network": "VISA",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 476,
+        "timestamp": 1769916965.158822
+      },
+      {
+        "txn_id": "7f99a8ce-05d0-4fc0-9f6d-d60b387c87c5",
+        "merchant_id": "m_098",
+        "amount": 1299,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_86ab8cbe58",
+        "bin": "424242",
+        "is_international": true,
+        "terminal_id": "POS",
+        "payment_method": "CARD",
+        "issuer_bank": "ICICI",
+        "network": "MASTERCARD",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 450,
+        "timestamp": 1769916965.158822
+      },
+      {
+        "txn_id": "d7efca59-8ead-4376-bc28-8366d69edbab",
+        "merchant_id": "m_044",
+        "amount": 5000,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_462c39f8e9",
+        "bin": "525252",
+        "is_international": false,
+        "terminal_id": "POS",
+        "payment_method": "CARD",
+        "issuer_bank": "SBI",
+        "network": "VISA",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 330,
+        "timestamp": 1769916965.158822
+      },
+      {
+        "txn_id": "1759ace6-b261-4d6c-b508-698324c87d58",
+        "merchant_id": "m_065",
+        "amount": 499,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_e0850a775c",
+        "bin": "525252",
+        "is_international": true,
+        "terminal_id": "WEB_BROWSER",
+        "payment_method": "UPI",
+        "issuer_bank": "SBI",
+        "network": "MASTERCARD",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 301,
+        "timestamp": 1769916965.158822
+      },
+      {
+        "txn_id": "c836496a-0bf4-4f95-954e-e55f60451476",
+        "merchant_id": "m_079",
+        "amount": 99,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_fa7aec4efb",
+        "bin": "424242",
+        "is_international": true,
+        "terminal_id": "APP_SDK",
+        "payment_method": "CARD",
+        "issuer_bank": "AXIS",
+        "network": "RUPAY",
+        "phase": "AUTH",
+        "status": "FAILURE",
+        "latency_ms": 614,
+        "timestamp": 1769916965.158822
+      },
+      {
+        "txn_id": "1afbbfd1-5b74-46e9-8889-59f068f99679",
+        "merchant_id": "m_028",
+        "amount": 1299,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_f292c8c5c2",
+        "bin": "525252",
+        "is_international": true,
+        "terminal_id": "POS",
+        "payment_method": "CARD",
+        "issuer_bank": "AXIS",
+        "network": "RUPAY",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 697,
+        "timestamp": 1769916965.158822
+      },
+      {
+        "txn_id": "7675543b-be81-4025-b07d-269e1a71de2c",
+        "merchant_id": "m_055",
+        "amount": 5000,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_43f64dc777",
+        "bin": "525252",
+        "is_international": true,
+        "terminal_id": "POS",
+        "payment_method": "UPI",
+        "issuer_bank": "HDFC",
+        "network": "MASTERCARD",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 586,
+        "timestamp": 1769916965.158822
+      },
+      {
+        "txn_id": "a82adc61-ef04-4d25-bff2-3557c5828db4",
+        "merchant_id": "m_025",
+        "amount": 499,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_97623535a9",
+        "bin": "424242",
+        "is_international": false,
+        "terminal_id": "APP_SDK",
+        "payment_method": "CARD",
+        "issuer_bank": "AXIS",
+        "network": "VISA",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 495,
+        "timestamp": 1769916965.158822
+      },
+      {
+        "txn_id": "a54660f9-84f0-4e3e-9fb3-a0d0eca2c71a",
+        "merchant_id": "m_010",
+        "amount": 5000,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_749fc650ca",
+        "bin": "525252",
+        "is_international": true,
+        "terminal_id": "POS",
+        "payment_method": "UPI",
+        "issuer_bank": "HDFC",
+        "network": "MASTERCARD",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 489,
+        "timestamp": 1769916965.158822
+      },
+      {
+        "txn_id": "5f2e96a2-cc0b-4272-adea-97f9879da797",
+        "merchant_id": "m_041",
+        "amount": 99,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_42f0bec331",
+        "bin": "525252",
+        "is_international": false,
+        "terminal_id": "POS",
+        "payment_method": "UPI",
+        "issuer_bank": "AXIS",
+        "network": "RUPAY",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 111,
+        "timestamp": 1769916965.158822
+      },
+      {
+        "txn_id": "a124f60f-79f9-4afa-a547-f7891b8543a9",
+        "merchant_id": "m_015",
+        "amount": 499,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_a8cee66e47",
+        "bin": "525252",
+        "is_international": false,
+        "terminal_id": "POS",
+        "payment_method": "CARD",
+        "issuer_bank": "AXIS",
+        "network": "RUPAY",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 467,
+        "timestamp": 1769916965.158822
+      },
+      {
+        "txn_id": "5efdef5d-a219-4025-86d6-0fd0337bb026",
+        "merchant_id": "m_082",
+        "amount": 5000,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_724213d959",
+        "bin": "424242",
+        "is_international": true,
+        "terminal_id": "WEB_BROWSER",
+        "payment_method": "UPI",
+        "issuer_bank": "SBI",
+        "network": "MASTERCARD",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 760,
+        "timestamp": 1769916965.1597226
+      },
+      {
+        "txn_id": "10462711-382d-4e76-9c2d-b25c1f057a03",
+        "merchant_id": "m_090",
+        "amount": 499,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_5d85be4cc5",
+        "bin": "424242",
+        "is_international": false,
+        "terminal_id": "WEB_BROWSER",
+        "payment_method": "CARD",
+        "issuer_bank": "SBI",
+        "network": "VISA",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 151,
+        "timestamp": 1769916965.1597226
+      },
+      {
+        "txn_id": "b0b01cbf-2d16-4ffa-b274-bd84d787a1d0",
+        "merchant_id": "m_054",
+        "amount": 99,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_83f814f7a9",
+        "bin": "424242",
+        "is_international": false,
+        "terminal_id": "WEB_BROWSER",
+        "payment_method": "CARD",
+        "issuer_bank": "ICICI",
+        "network": "MASTERCARD",
+        "phase": "AUTH",
+        "status": "FAILURE",
+        "latency_ms": 752,
+        "timestamp": 1769916965.1597226
+      },
+      {
+        "txn_id": "03dde51e-8c86-448d-9b9a-8d86a821cccb",
+        "merchant_id": "m_020",
+        "amount": 499,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_c32ffef1ae",
+        "bin": "424242",
+        "is_international": true,
+        "terminal_id": "APP_SDK",
+        "payment_method": "CARD",
+        "issuer_bank": "AXIS",
+        "network": "RUPAY",
+        "phase": "AUTH",
+        "status": "FAILURE",
+        "latency_ms": 458,
+        "timestamp": 1769916965.1597226
+      },
+      {
+        "txn_id": "7f4b9a96-88e4-49ca-b512-42d5997b09ee",
+        "merchant_id": "m_049",
+        "amount": 5000,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_2c69bc9b34",
+        "bin": "424242",
+        "is_international": false,
+        "terminal_id": "POS",
+        "payment_method": "UPI",
+        "issuer_bank": "SBI",
+        "network": "VISA",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 461,
+        "timestamp": 1769916965.1597226
+      },
+      {
+        "txn_id": "91dbf876-d371-47d6-896d-0e9872f997f2",
+        "merchant_id": "m_022",
+        "amount": 499,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_b2cc86ae48",
+        "bin": "424242",
+        "is_international": true,
+        "terminal_id": "POS",
+        "payment_method": "CARD",
+        "issuer_bank": "SBI",
+        "network": "RUPAY",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 569,
+        "timestamp": 1769916965.1597226
+      },
+      {
+        "txn_id": "0ee776f9-aa46-473b-82f6-5f365e8b1c0d",
+        "merchant_id": "m_032",
+        "amount": 99,
+        "currency": "INR",
+        "retry_count": 0,
+        "customer_id": "cust_bdd2d3af3a",
+        "bin": "525252",
+        "is_international": false,
+        "terminal_id": "APP_SDK",
+        "payment_method": "CARD",
+        "issuer_bank": "SBI",
+        "network": "MASTERCARD",
+        "phase": "AUTH",
+        "status": "SUCCESS",
+        "latency_ms": 596,
+        "timestamp": 1769916965.1597226
+      }
+    ],
+    "metrics": {
+      "global_success_rate": 85.0,
+      "bank_specific_sr": {
+        "AXIS": 71.42857142857143,
+        "HDFC": 100.0,
+        "ICICI": 75.0,
+        "SBI": 100.0
+      },
+      "method_fatigue": {
+        "CARD": 75.0,
+        "UPI": 100.0
+      },
+      "latency_percentiles": {
+        "p50": 482.5,
+        "p95": 760.25,
+        "p99": 764.05,
+        "mean": 497.8,
+        "max": 765.0
+      },
+      "error_fingerprint": {},
+      "retry_storm_percent": 0.0,
+      "high_retry_txn_count": 0,
+      "volume_spike_factor": 0.4,
+      "sr_z_score": 5.0,
+      "total_volume": 20,
+      "risk_score_observation": 0.6
+    },
+    "hypotheses": [
+      {
+        "cause": "Anomalous Behavior",
+        "confidence": 0.75,
+        "evidence": [
+          "Z-score: 5.00 (>3.0)"
+        ],
+        "recommendation": "Check for bank outages or retry storms"
+      }
+    ],
+    "decision": {
+      "action": "CIRCUIT_BREAKER",
+      "target": "Anomalous Behavior",
+      "confidence": 0.75,
+      "primary_score": 0.085,
+      "mode": "RECOMMEND_ONLY",
+      "requires_approval": true,
+      "rationale": "Root cause: Anomalous Behavior. Primary: CIRCUIT_BREAKER (score: 0.09). Confidence: 75%. Mode: RECOMMEND_ONLY. Impact: +12% SR, -0ms latency.",
+      "alternatives": [
+        {
+          "name": "REROUTE_TRAFFIC",
+          "score": 0,
+          "description": "Reroute traffic to backup gateway"
+        },
+        {
+          "name": "RETRY_TUNING",
+          "score": 0,
+          "description": "Increase retry attempts and backoff"
+        }
+      ],
+      "risk_assessment": {
+        "blast_radius_safe": true,
+        "reversible": true,
+        "estimated_impact": {
+          "sr_improvement_pct": "+12%",
+          "latency_change_ms": "-0",
+          "cost_change_pct": "-10.0%"
+        }
+      }
+    },
+    "action_history": [],
+    "agent_thoughts": [
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 0.0% | Latency spike: P95=2455ms",
+        "data": {
+          "global_sr": "0.0%",
+          "z_score": "47.50",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 0.0,
+            "HDFC": 0.0,
+            "ICICI": 0.0,
+            "SBI": 0.0
+          },
+          "methods": {
+            "CARD": 0.0,
+            "UPI": 0.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "2455ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 The data indicates a critical failure across all banks and methods, with a success rate of 0.00% and an extremely high Z-Score, suggesting a systemic issue rather than isolated bank or method failures.",
+        "data": {
+          "hypotheses": [
+            {
+              "cause": "Complete system failure affecting all transactions",
+              "confidence": 0.95,
+              "evidence": [
+                "Global SR is 0.00%, indicating no successful transactions",
+                "All banks (AXIS, HDFC, ICICI, SBI) have 0.0% success rate",
+                "Z-Score of 47.50 indicates a significant anomaly"
+              ],
+              "recommendation": "Investigate system-wide issues such as network outages or critical software failures."
+            }
+          ],
+          "budget_used": "0% of daily limit"
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 95%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Global SR is 0.00%, indicating no successful transactions, All banks (AXIS, HDFC, ICICI, SBI) have 0.0% success rate. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 0.0% | Latency spike: P95=798ms",
+        "data": {
+          "global_sr": "0.0%",
+          "z_score": "47.50",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 0.0,
+            "HDFC": 0.0,
+            "ICICI": 0.0,
+            "SBI": 0.0
+          },
+          "methods": {
+            "CARD": 0.0,
+            "UPI": 0.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "798ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 The data indicates a total failure in the payment system, as evidenced by a 0.00% success rate globally and across all banks, combined with an extremely high Z-Score, suggesting a systemic issue rather than isolated incidents.",
+        "data": {
+          "hypotheses": [
+            {
+              "cause": "Complete failure in payment processing across all banks",
+              "confidence": 0.95,
+              "evidence": [
+                "Global SR is 0.00%, which is below the critical threshold of 90%",
+                "Z-Score is 47.50, indicating a significant anomaly",
+                "All banks (AXIS, HDFC, ICICI, SBI) have a success rate of 0.0%"
+              ],
+              "recommendation": "Investigate the payment processing system for a potential outage or critical error affecting all transactions."
+            }
+          ],
+          "budget_used": "0% of daily limit"
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 95%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Global SR is 0.00%, which is below the critical threshold of 90%, Z-Score is 47.50, indicating a significant anomaly. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 0.0% | Latency spike: P95=852ms",
+        "data": {
+          "global_sr": "0.0%",
+          "z_score": "47.50",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 0.0,
+            "HDFC": 0.0,
+            "ICICI": 0.0,
+            "SBI": 0.0
+          },
+          "methods": {
+            "CARD": 0.0,
+            "UPI": 0.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "852ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 The combination of a 0.00% success rate across all banks and a very high Z-Score suggests a critical, system-wide failure rather than isolated issues with specific banks or methods.",
+        "data": {
+          "hypotheses": [
+            {
+              "cause": "Complete system failure affecting all transactions",
+              "confidence": 0.95,
+              "evidence": [
+                "Global SR is 0.00%, indicating no successful transactions.",
+                "All banks (AXIS, HDFC, ICICI, SBI) have 0.0% success rate.",
+                "Z-Score is 47.50, indicating a significant anomaly."
+              ],
+              "recommendation": "Investigate system-wide issues such as network outages, API failures, or critical bugs in the payment processing system."
+            }
+          ],
+          "budget_used": "0% of daily limit"
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 95%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Global SR is 0.00%, indicating no successful transactions., All banks (AXIS, HDFC, ICICI, SBI) have 0.0% success rate.. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 15.0% | HDFC degraded: 0.0% SR | Latency spike: P95=768ms",
+        "data": {
+          "global_sr": "15.0%",
+          "z_score": "40.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 50.0,
+            "HDFC": 0.0,
+            "ICICI": 20.0,
+            "SBI": 0.0
+          },
+          "methods": {
+            "CARD": 16.666666666666664,
+            "UPI": 12.5
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "768ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 85%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR < 80%, Z-score: 40.00. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 10.0% | HDFC degraded: 0.0% SR | Latency spike: P95=897ms",
+        "data": {
+          "global_sr": "10.0%",
+          "z_score": "42.50",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 12.5,
+            "HDFC": 0.0,
+            "ICICI": 0.0,
+            "SBI": 25.0
+          },
+          "methods": {
+            "CARD": 16.666666666666664,
+            "UPI": 0.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "897ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 85%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR < 80%, Z-score: 42.50. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 0.0% | Latency spike: P95=762ms",
+        "data": {
+          "global_sr": "0.0%",
+          "z_score": "47.50",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 0.0,
+            "HDFC": 0.0,
+            "ICICI": 0.0,
+            "SBI": 0.0
+          },
+          "methods": {
+            "CARD": 0.0,
+            "UPI": 0.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "762ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 The Global Success Rate is critically low at 0.00%, and the Z-Score indicates a significant anomaly. All banks show a 0.0% success rate, suggesting a systemic issue rather than isolated bank failures.",
+        "data": {
+          "hypotheses": [
+            {
+              "cause": "Complete failure in payment processing system",
+              "confidence": 0.95,
+              "evidence": [
+                "Global SR is 0.00%, indicating no successful transactions",
+                "Z-Score is 47.50, which is significantly higher than the threshold of 3.0",
+                "All banks (AXIS, HDFC, ICICI, SBI) have a success rate of 0.0%"
+              ],
+              "recommendation": "Investigate the payment processing system for potential outages or critical errors. Check system logs and server status immediately."
+            }
+          ],
+          "budget_used": "0% of daily limit"
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 95%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Global SR is 0.00%, indicating no successful transactions, Z-Score is 47.50, which is significantly higher than the threshold of 3.0. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 5.0% | Latency spike: P95=1500ms",
+        "data": {
+          "global_sr": "5.0%",
+          "z_score": "45.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 0.0,
+            "HDFC": 50.0,
+            "ICICI": 0.0,
+            "SBI": 0.0
+          },
+          "methods": {
+            "CARD": 0.0,
+            "UPI": 9.090909090909092
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "1500ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 85%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR < 80%, Z-score: 45.00. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 25.0% | SBI degraded: 0.0% SR | Latency spike: P95=2169ms",
+        "data": {
+          "global_sr": "25.0%",
+          "z_score": "35.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 50.0,
+            "HDFC": 27.27272727272727,
+            "ICICI": 33.33333333333333,
+            "SBI": 0.0
+          },
+          "methods": {
+            "CARD": 12.5,
+            "UPI": 33.33333333333333
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "2169ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 85%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR < 80%, Z-score: 35.00. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 15.0% | ICICI degraded: 0.0% SR | Latency spike: P95=699ms",
+        "data": {
+          "global_sr": "15.0%",
+          "z_score": "40.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 33.33333333333333,
+            "HDFC": 28.57142857142857,
+            "ICICI": 0.0,
+            "SBI": 0.0
+          },
+          "methods": {
+            "CARD": 20.0,
+            "UPI": 10.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "699ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 85%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR < 80%, Z-score: 40.00. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 15.0% | HDFC degraded: 0.0% SR | Latency spike: P95=889ms",
+        "data": {
+          "global_sr": "15.0%",
+          "z_score": "40.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 18.181818181818183,
+            "HDFC": 0.0,
+            "ICICI": 0.0,
+            "SBI": 33.33333333333333
+          },
+          "methods": {
+            "CARD": 0.0,
+            "UPI": 37.5
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "889ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 85%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR < 80%, Z-score: 40.00. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 10.0% | HDFC degraded: 0.0% SR | Latency spike: P95=896ms",
+        "data": {
+          "global_sr": "10.0%",
+          "z_score": "42.50",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 14.285714285714285,
+            "HDFC": 0.0,
+            "ICICI": 16.666666666666664,
+            "SBI": 0.0
+          },
+          "methods": {
+            "CARD": 16.666666666666664,
+            "UPI": 0.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "896ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 85%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR < 80%, Z-score: 42.50. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 10.0% | AXIS degraded: 0.0% SR | Latency spike: P95=2673ms",
+        "data": {
+          "global_sr": "10.0%",
+          "z_score": "42.50",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 0.0,
+            "HDFC": 0.0,
+            "ICICI": 25.0,
+            "SBI": 16.666666666666664
+          },
+          "methods": {
+            "CARD": 16.666666666666664,
+            "UPI": 7.142857142857142
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "2673ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 85%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR < 80%, Z-score: 42.50. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 5.0% | Latency spike: P95=1700ms",
+        "data": {
+          "global_sr": "5.0%",
+          "z_score": "45.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 0.0,
+            "HDFC": 0.0,
+            "ICICI": 11.11111111111111,
+            "SBI": 0.0
+          },
+          "methods": {
+            "CARD": 16.666666666666664,
+            "UPI": 0.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "1700ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 85%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR < 80%, Z-score: 45.00. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 15.0% | SBI degraded: 0.0% SR | Latency spike: P95=2392ms",
+        "data": {
+          "global_sr": "15.0%",
+          "z_score": "40.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 33.33333333333333,
+            "HDFC": 20.0,
+            "ICICI": 25.0,
+            "SBI": 0.0
+          },
+          "methods": {
+            "CARD": 33.33333333333333,
+            "UPI": 0.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "2392ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 85%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR < 80%, Z-score: 40.00. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 25.0% | AXIS degraded: 0.0% SR | Latency spike: P95=699ms",
+        "data": {
+          "global_sr": "25.0%",
+          "z_score": "35.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 0.0,
+            "HDFC": 66.66666666666666,
+            "ICICI": 25.0,
+            "SBI": 25.0
+          },
+          "methods": {
+            "CARD": 11.11111111111111,
+            "UPI": 36.36363636363637
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "699ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 85%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR < 80%, Z-score: 35.00. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Latency spike: P95=873ms",
+        "data": {
+          "global_sr": "100.0%",
+          "z_score": "2.50",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 100.0,
+            "HDFC": 100.0,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 100.0,
+            "UPI": 100.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "873ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 System Healthy. LLM lookup skipped (Z=2.50)",
+        "data": {
+          "status": "SKIPPED",
+          "budget": {
+            "tokens_used_minute": 0,
+            "tokens_per_minute": 90000,
+            "tokens_used_day": 5000,
+            "tokens_per_day": 2000000,
+            "minute_percent": 0.0,
+            "day_percent": 0.25
+          }
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "System healthy, no action needed",
+        "data": {
+          "action": "NONE",
+          "confidence": 0.0,
+          "mode": "STANDBY",
+          "rationale": "No anomalies detected"
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "STANDBY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 85.0% | AXIS degraded: 66.7% SR | Latency spike: P95=704ms",
+        "data": {
+          "global_sr": "85.0%",
+          "z_score": "5.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 66.66666666666666,
+            "HDFC": 100.0,
+            "ICICI": 83.33333333333334,
+            "SBI": 83.33333333333334
+          },
+          "methods": {
+            "CARD": 80.0,
+            "UPI": 90.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "704ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 75%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Z-score: 5.00 (>3.0). Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "HDFC degraded: 75.0% SR | Latency spike: P95=3297ms",
+        "data": {
+          "global_sr": "90.0%",
+          "z_score": "2.50",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 80.0,
+            "HDFC": 75.0,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 84.61538461538461,
+            "UPI": 100.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "3297ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 60%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR: 90.0%. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "SBI degraded: 80.0% SR | Latency spike: P95=2807ms",
+        "data": {
+          "global_sr": "90.0%",
+          "z_score": "2.50",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 85.71428571428571,
+            "HDFC": 100.0,
+            "ICICI": 100.0,
+            "SBI": 80.0
+          },
+          "methods": {
+            "CARD": 100.0,
+            "UPI": 83.33333333333334
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "2807ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 60%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR: 90.0%. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "HDFC degraded: 75.0% SR | Latency spike: P95=876ms",
+        "data": {
+          "global_sr": "95.0%",
+          "z_score": "0.00",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 100.0,
+            "HDFC": 75.0,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 100.0,
+            "UPI": 88.88888888888889
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "876ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 System Healthy. LLM lookup skipped (Z=0.00)",
+        "data": {
+          "status": "SKIPPED",
+          "budget": {
+            "tokens_used_minute": 0,
+            "tokens_per_minute": 90000,
+            "tokens_used_day": 5000,
+            "tokens_per_day": 2000000,
+            "minute_percent": 0.0,
+            "day_percent": 0.25
+          }
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "System healthy, no action needed",
+        "data": {
+          "action": "NONE",
+          "confidence": 0.0,
+          "mode": "STANDBY",
+          "rationale": "No anomalies detected"
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "STANDBY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 85.0% | AXIS degraded: 66.7% SR | Latency spike: P95=1937ms",
+        "data": {
+          "global_sr": "85.0%",
+          "z_score": "5.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 66.66666666666666,
+            "HDFC": 100.0,
+            "ICICI": 100.0,
+            "SBI": 87.5
+          },
+          "methods": {
+            "CARD": 88.88888888888889,
+            "UPI": 81.81818181818183
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "1937ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 75%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Z-score: 5.00 (>3.0). Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "AXIS degraded: 75.0% SR | Latency spike: P95=765ms",
+        "data": {
+          "global_sr": "95.0%",
+          "z_score": "0.00",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 75.0,
+            "HDFC": 100.0,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 83.33333333333334,
+            "UPI": 100.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "765ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 System Healthy. LLM lookup skipped (Z=0.00)",
+        "data": {
+          "status": "SKIPPED",
+          "budget": {
+            "tokens_used_minute": 0,
+            "tokens_per_minute": 90000,
+            "tokens_used_day": 5000,
+            "tokens_per_day": 2000000,
+            "minute_percent": 0.0,
+            "day_percent": 0.25
+          }
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "System healthy, no action needed",
+        "data": {
+          "action": "NONE",
+          "confidence": 0.0,
+          "mode": "STANDBY",
+          "rationale": "No anomalies detected"
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "STANDBY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "HDFC degraded: 83.3% SR | Latency spike: P95=769ms",
+        "data": {
+          "global_sr": "95.0%",
+          "z_score": "0.00",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 100.0,
+            "HDFC": 83.33333333333334,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 100.0,
+            "UPI": 88.88888888888889
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "769ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 System Healthy. LLM lookup skipped (Z=0.00)",
+        "data": {
+          "status": "SKIPPED",
+          "budget": {
+            "tokens_used_minute": 0,
+            "tokens_per_minute": 90000,
+            "tokens_used_day": 5000,
+            "tokens_per_day": 2000000,
+            "minute_percent": 0.0,
+            "day_percent": 0.25
+          }
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "System healthy, no action needed",
+        "data": {
+          "action": "NONE",
+          "confidence": 0.0,
+          "mode": "STANDBY",
+          "rationale": "No anomalies detected"
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "STANDBY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "AXIS degraded: 85.7% SR | Latency spike: P95=791ms",
+        "data": {
+          "global_sr": "95.0%",
+          "z_score": "0.00",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 85.71428571428571,
+            "HDFC": 100.0,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 100.0,
+            "UPI": 92.3076923076923
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "791ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 System Healthy. LLM lookup skipped (Z=0.00)",
+        "data": {
+          "status": "SKIPPED",
+          "budget": {
+            "tokens_used_minute": 0,
+            "tokens_per_minute": 90000,
+            "tokens_used_day": 5000,
+            "tokens_per_day": 2000000,
+            "minute_percent": 0.0,
+            "day_percent": 0.25
+          }
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "System healthy, no action needed",
+        "data": {
+          "action": "NONE",
+          "confidence": 0.0,
+          "mode": "STANDBY",
+          "rationale": "No anomalies detected"
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "STANDBY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 85.0% | AXIS degraded: 75.0% SR | Latency spike: P95=765ms",
+        "data": {
+          "global_sr": "85.0%",
+          "z_score": "5.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 75.0,
+            "HDFC": 83.33333333333334,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 88.88888888888889,
+            "UPI": 81.81818181818183
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "765ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 75%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Z-score: 5.00 (>3.0). Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "HDFC degraded: 75.0% SR | Latency spike: P95=714ms",
+        "data": {
+          "global_sr": "90.0%",
+          "z_score": "2.50",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 100.0,
+            "HDFC": 75.0,
+            "ICICI": 85.71428571428571,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 100.0,
+            "UPI": 77.77777777777779
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "714ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 60%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR: 90.0%. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "AXIS degraded: 80.0% SR | Latency spike: P95=592ms",
+        "data": {
+          "global_sr": "95.0%",
+          "z_score": "0.00",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 80.0,
+            "HDFC": 100.0,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 100.0,
+            "UPI": 90.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "592ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 System Healthy. LLM lookup skipped (Z=0.00)",
+        "data": {
+          "status": "SKIPPED",
+          "budget": {
+            "tokens_used_minute": 0,
+            "tokens_per_minute": 90000,
+            "tokens_used_day": 5000,
+            "tokens_per_day": 2000000,
+            "minute_percent": 0.0,
+            "day_percent": 0.25
+          }
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "System healthy, no action needed",
+        "data": {
+          "action": "NONE",
+          "confidence": 0.0,
+          "mode": "STANDBY",
+          "rationale": "No anomalies detected"
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "STANDBY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 65.0% | SBI degraded: 33.3% SR | Latency spike: P95=861ms",
+        "data": {
+          "global_sr": "65.0%",
+          "z_score": "15.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 71.42857142857143,
+            "HDFC": 60.0,
+            "ICICI": 80.0,
+            "SBI": 33.33333333333333
+          },
+          "methods": {
+            "CARD": 66.66666666666666,
+            "UPI": 63.63636363636363
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "861ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 85%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR < 80%, Z-score: 15.00. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 85.0% | AXIS degraded: 25.0% SR | Latency spike: P95=863ms",
+        "data": {
+          "global_sr": "85.0%",
+          "z_score": "5.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 25.0,
+            "HDFC": 100.0,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 80.0,
+            "UPI": 90.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "863ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 75%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Z-score: 5.00 (>3.0). Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "HDFC degraded: 80.0% SR | Latency spike: P95=779ms",
+        "data": {
+          "global_sr": "95.0%",
+          "z_score": "0.00",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 100.0,
+            "HDFC": 80.0,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 91.66666666666666,
+            "UPI": 100.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "779ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 System Healthy. LLM lookup skipped (Z=0.00)",
+        "data": {
+          "status": "SKIPPED",
+          "budget": {
+            "tokens_used_minute": 0,
+            "tokens_per_minute": 90000,
+            "tokens_used_day": 5000,
+            "tokens_per_day": 2000000,
+            "minute_percent": 0.0,
+            "day_percent": 0.25
+          }
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "System healthy, no action needed",
+        "data": {
+          "action": "NONE",
+          "confidence": 0.0,
+          "mode": "STANDBY",
+          "rationale": "No anomalies detected"
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "STANDBY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "AXIS degraded: 75.0% SR | Latency spike: P95=755ms",
+        "data": {
+          "global_sr": "95.0%",
+          "z_score": "0.00",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 75.0,
+            "HDFC": 100.0,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 100.0,
+            "UPI": 92.3076923076923
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "755ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 System Healthy. LLM lookup skipped (Z=0.00)",
+        "data": {
+          "status": "SKIPPED",
+          "budget": {
+            "tokens_used_minute": 0,
+            "tokens_per_minute": 90000,
+            "tokens_used_day": 5000,
+            "tokens_per_day": 2000000,
+            "minute_percent": 0.0,
+            "day_percent": 0.25
+          }
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "System healthy, no action needed",
+        "data": {
+          "action": "NONE",
+          "confidence": 0.0,
+          "mode": "STANDBY",
+          "rationale": "No anomalies detected"
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "STANDBY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 85.0% | SBI degraded: 33.3% SR | Latency spike: P95=1814ms",
+        "data": {
+          "global_sr": "85.0%",
+          "z_score": "5.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 100.0,
+            "HDFC": 100.0,
+            "ICICI": 66.66666666666666,
+            "SBI": 33.33333333333333
+          },
+          "methods": {
+            "CARD": 81.81818181818183,
+            "UPI": 88.88888888888889
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "1814ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 75%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Z-score: 5.00 (>3.0). Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 85.0% | ICICI degraded: 0.0% SR | Latency spike: P95=705ms",
+        "data": {
+          "global_sr": "85.0%",
+          "z_score": "5.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 80.0,
+            "HDFC": 83.33333333333334,
+            "ICICI": 0.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 80.0,
+            "UPI": 86.66666666666667
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "705ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 75%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Z-score: 5.00 (>3.0). Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "HDFC degraded: 75.0% SR | Latency spike: P95=851ms",
+        "data": {
+          "global_sr": "90.0%",
+          "z_score": "2.50",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 83.33333333333334,
+            "HDFC": 75.0,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 75.0,
+            "UPI": 100.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "851ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 60%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR: 90.0%. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Latency spike: P95=776ms",
+        "data": {
+          "global_sr": "100.0%",
+          "z_score": "2.50",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 100.0,
+            "HDFC": 100.0,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 100.0,
+            "UPI": 100.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "776ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 System Healthy. LLM lookup skipped (Z=2.50)",
+        "data": {
+          "status": "SKIPPED",
+          "budget": {
+            "tokens_used_minute": 0,
+            "tokens_per_minute": 90000,
+            "tokens_used_day": 5000,
+            "tokens_per_day": 2000000,
+            "minute_percent": 0.0,
+            "day_percent": 0.25
+          }
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "System healthy, no action needed",
+        "data": {
+          "action": "NONE",
+          "confidence": 0.0,
+          "mode": "STANDBY",
+          "rationale": "No anomalies detected"
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "STANDBY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 85.0% | ICICI degraded: 75.0% SR | Latency spike: P95=674ms",
+        "data": {
+          "global_sr": "85.0%",
+          "z_score": "5.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 100.0,
+            "HDFC": 87.5,
+            "ICICI": 75.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 87.5,
+            "UPI": 83.33333333333334
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "674ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 75%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Z-score: 5.00 (>3.0). Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 85.0% | SBI degraded: 60.0% SR | Latency spike: P95=756ms",
+        "data": {
+          "global_sr": "85.0%",
+          "z_score": "5.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 100.0,
+            "HDFC": 80.0,
+            "ICICI": 100.0,
+            "SBI": 60.0
+          },
+          "methods": {
+            "CARD": 72.72727272727273,
+            "UPI": 100.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "756ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 75%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Z-score: 5.00 (>3.0). Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 85.0% | AXIS degraded: 60.0% SR | Latency spike: P95=828ms",
+        "data": {
+          "global_sr": "85.0%",
+          "z_score": "5.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 60.0,
+            "HDFC": 100.0,
+            "ICICI": 80.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 92.3076923076923,
+            "UPI": 71.42857142857143
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "828ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 75%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Z-score: 5.00 (>3.0). Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 80.0% | ICICI degraded: 50.0% SR | Latency spike: P95=855ms",
+        "data": {
+          "global_sr": "80.0%",
+          "z_score": "7.50",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 85.71428571428571,
+            "HDFC": 83.33333333333334,
+            "ICICI": 50.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 71.42857142857143,
+            "UPI": 84.61538461538461
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "855ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 75%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Z-score: 7.50 (>3.0). Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "HDFC degraded: 80.0% SR | Latency spike: P95=2489ms",
+        "data": {
+          "global_sr": "90.0%",
+          "z_score": "2.50",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 100.0,
+            "HDFC": 80.0,
+            "ICICI": 80.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 100.0,
+            "UPI": 77.77777777777779
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "2489ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 60%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: SR: 90.0%. Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "HDFC degraded: 87.5% SR | Latency spike: P95=767ms",
+        "data": {
+          "global_sr": "95.0%",
+          "z_score": "0.00",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 100.0,
+            "HDFC": 87.5,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 100.0,
+            "UPI": 90.9090909090909
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "767ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 System Healthy. LLM lookup skipped (Z=0.00)",
+        "data": {
+          "status": "SKIPPED",
+          "budget": {
+            "tokens_used_minute": 0,
+            "tokens_per_minute": 90000,
+            "tokens_used_day": 5000,
+            "tokens_per_day": 2000000,
+            "minute_percent": 0.0,
+            "day_percent": 0.25
+          }
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "System healthy, no action needed",
+        "data": {
+          "action": "NONE",
+          "confidence": 0.0,
+          "mode": "STANDBY",
+          "rationale": "No anomalies detected"
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "STANDBY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "AXIS degraded: 85.7% SR | Latency spike: P95=899ms",
+        "data": {
+          "global_sr": "95.0%",
+          "z_score": "0.00",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 85.71428571428571,
+            "HDFC": 100.0,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 87.5,
+            "UPI": 100.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "899ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 System Healthy. LLM lookup skipped (Z=0.00)",
+        "data": {
+          "status": "SKIPPED",
+          "budget": {
+            "tokens_used_minute": 0,
+            "tokens_per_minute": 90000,
+            "tokens_used_day": 5000,
+            "tokens_per_day": 2000000,
+            "minute_percent": 0.0,
+            "day_percent": 0.25
+          }
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "System healthy, no action needed",
+        "data": {
+          "action": "NONE",
+          "confidence": 0.0,
+          "mode": "STANDBY",
+          "rationale": "No anomalies detected"
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "STANDBY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 85.0% | HDFC degraded: 60.0% SR | Latency spike: P95=645ms",
+        "data": {
+          "global_sr": "85.0%",
+          "z_score": "5.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 100.0,
+            "HDFC": 60.0,
+            "ICICI": 83.33333333333334,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 90.0,
+            "UPI": 80.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "645ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 75%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Z-score: 5.00 (>3.0). Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Latency spike: P95=1914ms",
+        "data": {
+          "global_sr": "100.0%",
+          "z_score": "2.50",
+          "risk": "0.10",
+          "banks": {
+            "AXIS": 100.0,
+            "HDFC": 100.0,
+            "ICICI": 100.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 100.0,
+            "UPI": 100.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "1914ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "\u2713 System Healthy. LLM lookup skipped (Z=2.50)",
+        "data": {
+          "status": "SKIPPED",
+          "budget": {
+            "tokens_used_minute": 0,
+            "tokens_per_minute": 90000,
+            "tokens_used_day": 5000,
+            "tokens_per_day": 2000000,
+            "minute_percent": 0.0,
+            "day_percent": 0.25
+          }
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "System healthy, no action needed",
+        "data": {
+          "action": "NONE",
+          "confidence": 0.0,
+          "mode": "STANDBY",
+          "rationale": "No anomalies detected"
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "STANDBY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      },
+      {
+        "stage": "Observation",
+        "message": "Critical: Global SR 85.0% | AXIS degraded: 71.4% SR | Latency spike: P95=760ms",
+        "data": {
+          "global_sr": "85.0%",
+          "z_score": "5.00",
+          "risk": "0.60",
+          "banks": {
+            "AXIS": 71.42857142857143,
+            "HDFC": 100.0,
+            "ICICI": 75.0,
+            "SBI": 100.0
+          },
+          "methods": {
+            "CARD": 75.0,
+            "UPI": 100.0
+          },
+          "retry_storm": "0.0%",
+          "errors": {},
+          "latency_p95": "760ms"
+        }
+      },
+      {
+        "stage": "Reasoning",
+        "message": "WarningLLM call failed after retries. Using heuristic fallback.",
+        "data": {
+          "retries_exhausted": true
+        }
+      },
+      {
+        "stage": "Decision",
+        "message": "AWAITING_APPROVAL: CIRCUIT_BREAKER (confidence: 75%)",
+        "data": {
+          "primary_action": "CIRCUIT_BREAKER",
+          "score": "0.09",
+          "alternatives": [
+            "REROUTE_TRAFFIC",
+            "RETRY_TUNING"
+          ],
+          "requires_approval": true,
+          "blast_radius_safe": true,
+          "explanation": "Analyzed 1 hypotheses. Evidence: Z-score: 5.00 (>3.0). Considered 4 actions: Best: CIRCUIT_BREAKER vs REROUTE_TRAFFIC vs RETRY_TUNING."
+        }
+      },
+      {
+        "stage": "Action",
+        "message": "No autonomous action (RECOMMEND mode)",
+        "data": {
+          "status": "SKIPPED",
+          "reason": "RECOMMEND_ONLY"
+        }
+      },
+      {
+        "stage": "Learning",
+        "message": "No actions to evaluate",
+        "data": {
+          "status": "SKIPPED"
+        }
+      }
+    ],
+    "risk_score": 0.6
+  }
+}

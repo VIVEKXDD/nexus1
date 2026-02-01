@@ -1,0 +1,59 @@
+import sqlite3
+import json
+import os
+
+DB_PATH = "brain/feedback_loop.db"
+
+def init_db():
+    os.makedirs(os.path.dirname(DB_PATH), exist_ok=True)
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    cursor.execute('''
+        CREATE TABLE IF NOT EXISTS action_outcomes (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            timestamp REAL,
+            action_type TEXT,
+            target TEXT,
+            outcome TEXT,
+            sr_before REAL,
+            sr_after REAL
+        )
+    ''')
+    conn.commit()
+    conn.close()
+
+def log_outcome(action, target, outcome, sr_before, sr_after):
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    cursor.execute(
+        "INSERT INTO action_outcomes (timestamp, action_type, target, outcome, sr_before, sr_after) VALUES (?, ?, ?, ?, ?, ?)",
+        (action['timestamp'], action['action'], target, outcome, sr_before, sr_after)
+    )
+    conn.commit()
+    conn.close()
+
+def get_recent_performance(action_type, target, limit=5):
+    """
+    Returns the success rate of a specific action in the past.
+    Used by Reasoning Agent to weight confidence.
+    """
+    try:
+        conn = sqlite3.connect(DB_PATH)
+        cursor = conn.cursor()
+        cursor.execute(
+            "SELECT outcome FROM action_outcomes WHERE action_type=? AND target=? ORDER BY id DESC LIMIT ?",
+            (action_type, target, limit)
+        )
+        rows = cursor.fetchall()
+        conn.close()
+        
+        if not rows:
+            return 0.5 # Neutral confidence if no history
+            
+        successes = sum(1 for r in rows if r[0] == "SUCCESS")
+        return successes / len(rows)
+    except Exception:
+        return 0.5
+
+# Initialize on import
+init_db()

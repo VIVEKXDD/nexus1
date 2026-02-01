@@ -1,0 +1,7 @@
+langgraph
+pandas
+numpy
+asyncio
+openai
+streamlit
+plotly
